@@ -1,102 +1,117 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=Backend+%26+Full-Stack+Engineering;AI+Developer+Tools+%7C+MCP+%7C+Open+Source;Build+it.+Test+it.+Understand+it." alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Mayank Sharma — Backend Systems, AI & MCP Tooling, Open Source" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
-# Mayank Sharma
+<br/>
 
-**B.Tech CSE · Software Product Engineering · Kalvium × JECRC University · Class of 2029**
-
-<a href="https://linkedin.com/in/mayank-sharma-7b277b312"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:msharma.dev.in@gmail.com"><img src="https://img.shields.io/badge/Email-msharma.dev.in%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://linkedin.com/in/mayank-sharma-7b277b312"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:msharma.dev.in@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+<a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-161B22?style=flat-square" alt="Projects" /></a>&nbsp;
+<a href="#open-source"><img src="https://img.shields.io/badge/Open_Source-161B22?style=flat-square" alt="Open Source" /></a>&nbsp;
+<a href="#tech-stack"><img src="https://img.shields.io/badge/Stack-161B22?style=flat-square" alt="Stack" /></a>
 
 </div>
 
----
+<br/>
 
-I build backend systems, real-time web applications, and AI/MCP developer tools — focused on correctness, reliability, and clean API design. I learn by shipping end-to-end systems and landing regression-tested fixes in established open-source codebases.
+<p align="center">
+  I build backend systems, real-time web applications, and AI/MCP developer tools — focused on correctness, reliability, and clean API design.<br/>
+  I learn by shipping end-to-end systems and landing regression-tested fixes upstream.
+</p>
 
-**Core focus:** Python · TypeScript · FastAPI · PostgreSQL · Redis · MCP & RAG · Rust fundamentals
+<br/>
 
-## Open source contributions
+## Featured Projects
 
-| Project | Contribution | Status |
-|---|---|---|
-| **[Boa](https://github.com/boa-dev/boa/pull/5528)** | Fixed `Map` and `Set` iterator indices after `clear()`, with regression tests for active iterators. | Merged |
-| **[React Native](https://github.com/react/react-native/pull/57487)** | Fixed decimal value parsing in the `transformOrigin` string parser. | Merged ([`0a60ec9`](https://github.com/react/react-native/commit/0a60ec9deab31bcefa7ca9947276222f078b0c36) via Meta sync) |
-| **[gprMax](https://github.com/gprMax/gprMax/pulls?q=is%3Apr+author%3AMayankSharma-2812+is%3Amerged)** | **7 merged PRs** including mutable default argument fixes ([`#854`](https://github.com/gprMax/gprMax/pull/854)), CLI `--overwrite` support, non-ASCII header handling, and Windows multiprocessing safety. | Merged |
-| **[hol-guard](https://github.com/hashgraph-online/hol-guard/pull/7394)** | Added an Agent Hub MCP server integration contribution. | Merged |
-| **[skpro](https://github.com/sktime/skpro/pull/937)** | Fixed `SquaredDistrLoss` using `log_pdf` instead of `pdf` with tests; consolidated duplicate feature validation in [`#917`](https://github.com/sktime/skpro/pull/917). | Merged |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧬 StreamGuard</h3>
+      <p>Local-first streaming bioinformatics platform for incremental Nanopore sequencing, AMR candidate evidence, and reproducible genomic surveillance.</p>
+      <p><sub>• FASTQ/gzip replay over Redis Streams · idempotent QC, <code>Kraken2</code> &amp; <code>minimap2</code><br/>• Real-time SSE console with versioned policies &amp; Zod validation</sub></p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>React 19</code> <code>Docker</code></p>
+      <p><a href="https://github.com/MayankSharma-2812/streamguard"><strong>Repository →</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Agent Hub</h3>
+      <p>Zero-cloud-cost multi-agent coordination server and real-time Kanban dashboard for autonomous AI coding agents.</p>
+      <p><sub>• MCP-native server for Antigravity, Claude &amp; Cursor + <code>hubd</code> daemon<br/>• Git worktree isolation and mutual file locking to avoid conflicts</sub></p>
+      <p><code>TypeScript</code> <code>Node.js</code> <code>MCP</code> <code>Git Worktrees</code></p>
+      <p><a href="https://github.com/MayankSharma-2812/agnt-hub"><strong>Repository →</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🪐 VyomPath</h3>
+      <p>Air-gapped Martian traverse exploration workspace built for <strong>NASA Space Apps 2026</strong> using sub-meter HiRISE stereo DTMs at Jezero Crater.</p>
+      <p><sub>• Multi-scale slope &amp; traverse feasibility on Float32 rasters<br/>• <strong>293 passing tests</strong> · runs 100% offline on local loopback</sub></p>
+      <p><code>Python</code> <code>FastAPI</code> <code>React 18</code> <code>OpenLayers</code></p>
+      <p><a href="https://vyompath.onrender.com/"><strong>Live demo</strong></a> · <a href="https://github.com/MayankSharma-2812/vyompath-spaceapps-2026"><strong>Repository →</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧰 RentFlow</h3>
+      <p>Collaborative event-equipment rental operations app engineered to prevent scheduling conflicts across inventory and dispatch.</p>
+      <p><sub>• Persistent booking, warehouse dispatch, returns &amp; role-based access<br/>• Firebase Auth with automated audit and verification tests</sub></p>
+      <p><code>Flutter</code> <code>Dart</code> <code>Firebase</code></p>
+      <p><a href="https://github.com/kalviumcommunity/SW2627-Flutter-DART-RentMate"><strong>Repository →</strong></a></p>
+    </td>
+  </tr>
+</table>
 
-*Also merged: [`devtrack#4654`](https://github.com/Priyanshu-byte-coder/devtrack/pull/4654) (query parameter default fix) and minor doc/error-message fixes in [sktime (`#9585`)](https://github.com/sktime/sktime/pull/9585) and [skpro (`#833`)](https://github.com/sktime/skpro/pull/833).*
+<br/>
 
-## Featured projects
+## Open Source
 
-### 🧬 StreamGuard — streaming bioinformatics platform
-Local-first platform for incremental Nanopore sequencing analysis, AMR candidate evidence, and reproducible genomic surveillance.
-- Memory-bounded FASTQ/gzip replay over **Redis Streams** with idempotent QC, `Kraken2` taxonomy, and `minimap2` AMR workers
-- Real-time **SSE** research console with versioned evidence-state policies and runtime Zod validation
-- **Stack:** Python, FastAPI, PostgreSQL 16, Redis 7, React 19, TypeScript, Docker Compose
+| Repository | Contribution | Status |
+| :--- | :--- | :---: |
+| **[boa-dev/boa](https://github.com/boa-dev/boa/pull/5528)** | Fixed `Map` and `Set` iterator indices after `clear()`, with regression tests for active iterators. | ![Merged](https://img.shields.io/badge/Merged-238636?style=flat-square) |
+| **[react/react-native](https://github.com/react/react-native/pull/57487)** | Fixed decimal value parsing in the `transformOrigin` string parser ([`0a60ec9`](https://github.com/react/react-native/commit/0a60ec9deab31bcefa7ca9947276222f078b0c36)). | ![Merged via Meta sync](https://img.shields.io/badge/Merged_(Meta_sync)-238636?style=flat-square) |
+| **[gprMax/gprMax](https://github.com/gprMax/gprMax/pulls?q=is%3Apr+author%3AMayankSharma-2812+is%3Amerged)** | **7 merged PRs** — mutable default fixes ([`#854`](https://github.com/gprMax/gprMax/pull/854)), CLI `--overwrite`, non-ASCII headers &amp; Windows multiprocessing safety. | ![7 Merged](https://img.shields.io/badge/7_Merged-238636?style=flat-square) |
+| **[hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard/pull/7394)** | Added an Agent Hub MCP server integration contribution. | ![Merged](https://img.shields.io/badge/Merged-238636?style=flat-square) |
+| **[sktime/skpro](https://github.com/sktime/skpro/pull/937)** | Fixed `SquaredDistrLoss` using `log_pdf` instead of `pdf` with tests; consolidated duplicate validation in [`#917`](https://github.com/sktime/skpro/pull/917). | ![Merged](https://img.shields.io/badge/Merged-238636?style=flat-square) |
 
-**[Repository →](https://github.com/MayankSharma-2812/streamguard)**
+<sub>Also merged: <a href="https://github.com/Priyanshu-byte-coder/devtrack/pull/4654"><code>devtrack#4654</code></a> (query param default fix), plus minor doc &amp; error-message fixes in <a href="https://github.com/sktime/sktime/pull/9585"><code>sktime#9585</code></a> and <a href="https://github.com/sktime/skpro/pull/833"><code>skpro#833</code></a>.</sub>
 
-### 🤖 Agent Hub (`agnt-hub`) — multi-agent MCP coordination
-Zero-cloud-cost coordination server and real-time Kanban dashboard for autonomous AI coding agents.
-- **MCP-native** tool server supporting Antigravity, Claude, and Cursor with headless daemon (`hubd`)
-- **Git worktree isolation** and mutual file locking to prevent parallel agent conflicts
-- **Stack:** TypeScript, Node.js, Model Context Protocol (MCP), Git Worktrees
+<br/>
 
-**[Repository →](https://github.com/MayankSharma-2812/agnt-hub)**
+## More Work
 
-### 🪐 VyomPath — NASA Space Apps 2026
-Air-gapped Martian traverse exploration workspace built for Jezero Crater using sub-meter HiRISE stereo DTMs.
-- Evaluates multi-scale slopes and mission-aware traverse feasibility directly on uncompressed Float32 rasters
-- Backed by **293 passing tests** and works completely offline on local loopback
-- **Stack:** Python, FastAPI, React 18, OpenLayers
-
-**[Live demo](https://vyompath.onrender.com/) · [Repository →](https://github.com/MayankSharma-2812/vyompath-spaceapps-2026)**
-
-### 🧰 RentFlow — event equipment rental operations
-Collaborative operations app designed to prevent scheduling conflicts across equipment inventory and dispatch.
-- Persistent booking/allocation workflows with warehouse dispatch, return intake, and role-based access
-- Firebase Authentication and automated audit/verification test coverage
-- **Stack:** Flutter/Dart, Firebase
-
-**[Repository →](https://github.com/kalviumcommunity/SW2627-Flutter-DART-RentMate)**
-
-## More work
-
-| Project | Summary | Links |
-|---|---|---|
-| **METHER OS** | Self-hosted personal AI orchestration environment with FastAPI, React/TS, event-driven tool calls, memory, and tiered permissions. | [Repo](https://github.com/MayankSharma-2812/METHER-OS) |
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **METHER OS** | Self-hosted AI orchestration environment with FastAPI, React/TS, event-driven tools, memory &amp; tiered permissions. | [Repo](https://github.com/MayankSharma-2812/METHER-OS) |
 | **LifeLine** | Emergency blood and critical-medicine discovery app (React, Node.js, Express, MongoDB, OpenRouter). | [Live](https://lifeline-amber-omega.vercel.app/) · [Repo](https://github.com/MayankSharma-2812/Lifeline) |
-| **Job Tracker** | Collaborative Next.js app — contributed auth/middleware signature verification, API fixes, and database consistency improvements. | [Repo](https://github.com/kalviumcommunity/SW2627-Nextjs-JobTracker) |
-| **GitHub Repo Analyzer** | Web tool for repository metrics, dependency inspection, and AI-assisted summaries. | [Live](https://github-repo-analyzer-by-mayank.vercel.app/) |
-| **AI Dataset Quality Inspector** | Prototype for automated bias, missingness, and drift detection in datasets. | [Repo](https://github.com/MayankSharma-2812/ai-dataset-quality-inspector) |
-| **Codebase Q&A** | Team RAG project over GitHub repos using PostgreSQL + pgvector and Ollama. *Status: In development.* | — |
+| **Job Tracker** | Collaborative Next.js app — auth/middleware signature verification, API fixes &amp; DB consistency improvements. | [Repo](https://github.com/kalviumcommunity/SW2627-Nextjs-JobTracker) |
+| **GitHub Repo Analyzer** | Repository metrics, dependency inspection, and AI-assisted summaries. | [Live](https://github-repo-analyzer-by-mayank.vercel.app/) |
+| **AI Dataset Quality Inspector** | Automated bias, missingness, and drift detection prototype. | [Repo](https://github.com/MayankSharma-2812/ai-dataset-quality-inspector) |
+| **Codebase Q&amp;A** | Team RAG project over GitHub repos using PostgreSQL + pgvector and Ollama. <sub><em>In development</em></sub> | — |
 
-## Technical toolkit
+<br/>
 
-| Area | Technologies |
-|---|---|
-| **Languages** | Python, TypeScript, JavaScript, Dart, C++, SQL, Solidity |
-| **Backend & APIs** | FastAPI, Node.js, Express, Flask, REST, SSE, MCP |
-| **Data & Queues** | PostgreSQL, pgvector, Redis Streams, MongoDB, SQLite, Firebase, Supabase |
-| **Frontend & Mobile** | React, Next.js, Tailwind CSS, Flutter, OpenLayers |
-| **AI / Systems** | RAG, Embeddings, Ollama, OpenRouter, Docker, Linux, Git, GitHub Actions |
+## Tech Stack
 
-## Education & recognition
+| | |
+| :--- | :--- |
+| **Languages** | `Python` `TypeScript` `JavaScript` `Dart` `C++` `SQL` `Solidity` |
+| **Backend & Data** | `FastAPI` `Node.js` `Express` `Flask` `PostgreSQL` `pgvector` `Redis Streams` `MongoDB` `SSE` `MCP` |
+| **Frontend & Mobile** | `React` `Next.js` `Tailwind CSS` `Flutter` `Firebase` `Supabase` `OpenLayers` |
+| **AI & Infrastructure** | `RAG` `Embeddings` `Ollama` `OpenRouter` `Docker` `Linux` `GitHub Actions` |
 
-- **B.Tech CSE — Software Product Engineering**, Kalvium × JECRC University (Expected 2029)
-- **Team Lead**, Smart India Hackathon 2025 (blockchain disaster-relief fund tracking — *LifeLink*)
+<br/>
+
+## Education & Recognition
+
+- **B.Tech CSE — Software Product Engineering**, Kalvium × JECRC University · *Expected 2029*
+- **Team Lead**, Smart India Hackathon 2025 (*LifeLink* — blockchain disaster-relief fund tracking)
 - **Participant**, NASA Space Apps Challenge 2026 — Jaipur (*VyomPath*)
 - **IT Wizard**, Birla Public School, Pilani · **Best Website Creator**, 2024
 
-## Looking for
+---
 
-Internships in **backend engineering, full-stack development, developer tooling, and AI infrastructure** — on teams that value correctness, tests, and clear code reviews.
-
-<div align="center">
-
-<a href="https://linkedin.com/in/mayank-sharma-7b277b312">LinkedIn</a> · <a href="mailto:msharma.dev.in@gmail.com">msharma.dev.in@gmail.com</a>
-
-</div>
+<p align="center">
+  <sub>Open to internships in <strong>backend engineering, full-stack, developer tooling &amp; AI infrastructure</strong>.</sub><br/>
+  <sub><a href="https://linkedin.com/in/mayank-sharma-7b277b312">LinkedIn</a> · <a href="mailto:msharma.dev.in@gmail.com">msharma.dev.in@gmail.com</a> · Jaipur, India</sub>
+</p>
